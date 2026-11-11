@@ -67,3 +67,16 @@ Correct: You get what you give
 - Let's catch up tomorrow
 - The temperature has been really high this Summer
 - Hello Fleur, do I need to speak Dutch to work in the Netherlands, or is English sufficient?
+
+- Estoy mal de la garganta 
+  I had got a sore throat
+
+- Como te mueves entre las demas islas
+  How do you travel between the other islands?
+
+- ¿Cómo pruebas tu arquitectura hexagonal? (verbo: test)
+  How do you test your hexagonal architecture?
+- ¿Qué haces cuando falla el pipeline de CI/CD? (verbo: do)
+  What do you do when the CI/CD pipeline fails?
+- ¿Por qué evitas las llaves compuestas? (verbo: avoid)
+  Why do you avoid composite keys?

@@ -3242,3 +3242,98 @@ los temas B2 se irán agregando conforme se cubra el checklist gramatical de B1.
   /aɪ dəʊnt nəʊ ðə wɜːd bət ɪts ðə ˈpɜːsn huː lɪvz nekst dɔː tə ju/
   *(No sé la palabra, pero es la persona que vive al lado de tu casa.)*
 
+
+## Día 43 — 2026-11-07: Sleep, dreams and rest (nivel B1)
+*(El sueño, los sueños y el descanso — tema ligero y universal: todos duermen y todos sueñan)*
+
+
+### Preguntas que probablemente te hagan:
+
+1. How many hours do you usually sleep per night?
+   /haʊ ˈmeni ˈaʊəz də ju ˈjuːʒəli sliːp pə naɪt/
+   *(¿Cuántas horas duermes normalmente por noche?)*
+
+2. Do you remember your dreams when you wake up?
+   /də ju rɪˈmembə jə ˈdremz wen ju ˈweɪk ʌp/
+   *(¿Recuerdas tus sueños cuando te despiertas?)*
+
+3. Are you a light sleeper or a heavy sleeper?
+   /ɑː ju ə laɪt ˈsliːpə ɔː ə ˈhevi ˈsliːpə/
+   *(¿Eres de sueño ligero o de sueño profundo?)*
+
+4. Do you use your phone in bed before sleeping?
+   /də ju juːz jə fəʊn ɪn bed bɪˈfɔː ˈsliːpɪŋ/
+   *(¿Usas el teléfono en la cama antes de dormir?)*
+
+5. What do you do when you can't sleep?
+   /wɒt də ju duː wen ju kɑːnt sliːp/
+   *(¿Qué haces cuando no puedes dormir?)*
+
+6. If you could choose your perfect dream, what would it be about?
+   /ɪf ju kʊd tʃuːz jə ˈpɜːfɪkt ˈdrem wɒt wʊd ɪt əˈbaʊt/
+   *(Si pudieras elegir tu sueño perfecto, ¿de qué trataría?)*
+
+
+### Respuestas de ejemplo (adapta a tu caso real):
+
+1. "I usually sleep about seven or eight hours a night."
+   /aɪ ˈjuːʒəli sliːp əˈbaʊt ˈsevn ɔː eɪt ˈaʊəz ə naɪt/
+
+2. "Sometimes I remember them, but most of the time I forget them as soon as I wake up."
+   /ˈsʌmtaɪms aɪ rɪˈmembə ðəm bət məʊst əv ðə taɪm aɪ fəˈɡet ðəm əˈsuːn əz aɪ ˈweɪk ʌp/
+   → "as soon as" = tan pronto como.
+
+3. "I'm a light sleeper — any little noise wakes me up."
+   /aɪm ə laɪt ˈsliːpə ˈeni ˈlɪtl nɔɪz weɪks miː ʌp/
+
+4. "I try not to, but I often check messages before I turn off the light."
+   /aɪ traɪ nɒt tə bət aɪ ˈɒfən tʃek ˈmesɪdʒəz bɪˈfɔː aɪ tɜːn ɒf ðə laɪt/
+
+5. "I read a book or listen to relaxing music until I feel sleepy."
+   /aɪ riːd ə bʊk ɔː lɪsn tə rɪˈlæksɪŋ ˈmjuːzɪk ənˈtɪl aɪ fiːl ˈsliːpi/
+
+6. "I'd dream about travelling somewhere quiet and beautiful, like a beach."
+   /aɪd driːm əˈbaʊt ˈtrævəlɪŋ ˈsʌmweə ˈkwaɪət ənd ˈbjuːtɪfl laɪk ə biːtʃ/
+
+
+### Preguntas para devolver (mantener la charla viva):
+
+- "Do you sleep better with the light on or off?"
+  /də ju sliːp ˈbetə wɪð ðə laɪt ɒn ɔː ɒf/
+  *(¿Duermes mejor con la luz encendida o apagada?)*
+
+- "Did you have any strange dreams as a child?"
+  /dɪd ju həv ˈeni streɪndʒ ˈdremz əz ə tʃaɪld/
+  *(¿Tuviste sueños extraños de pequeño?)*
+
+- "Do you take naps during the day?"
+  /də ju teɪk næps ˈdjʊərɪŋ ðə deɪ/
+  *(¿Te echas una siesta durante el día?)*
+
+
+### Vocabulario útil:
+
+- to fall asleep /tə fɔːl əˈsliːp/ — *quedarse dormido / dormirse* — "I fall asleep quickly."
+- a nightmare /ə ˈnaɪtmeə/ — *una pesadilla*
+- to wake up /tə ˈweɪk ʌp/ — *despertarse*
+- a light sleeper /ə laɪt ˈsliːpə/ — *quien duerme ligero (se despierta fácil)*
+- a heavy sleeper /ə ˈhevi ˈsliːpə/ — *quien duerme profundo*
+- to toss and turn /tə tɒs ənd tɜːn/ — *dar vueltas en la cama sin poder dormir*
+- to get a good night's sleep /tə get ə ɡʊd naɪts sliːp/ — *dormir bien por la noche*
+
+
+### Estructuras B1 para practicar:
+
+- "I usually..." /aɪ ˈjuːʒəli/ — *Normalmente...*
+- "I try not to..." /aɪ traɪ nɒt tə/ — *Trato de no...*
+- "until I feel..." /ənˈtɪl aɪ fiːl/ — *hasta que siento...*
+- "I'd dream about..." /aɪd driːm əˈbaʊt/ — *Soñaría con...*
+- "as soon as I..." /əˈsuːn əz aɪ/ — *tan pronto como yo...*
+
+
+### Frase de rescate:
+
+- "I don't know the word, but it's when you close your eyes and rest at night."
+  /aɪ dəʊnt nəʊ ðə wɜːd bət ɪts wen ju kləʊz jə aɪz ənd rest ət naɪt/
+  *(No sé la palabra, pero es cuando cierras los ojos y descansas por la noche.)*
+
