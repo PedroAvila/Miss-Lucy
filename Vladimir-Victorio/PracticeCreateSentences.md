@@ -80,3 +80,16 @@ Correct: You get what you give
   What do you do when the CI/CD pipeline fails?
 - ¿Por qué evitas las llaves compuestas? (verbo: avoid)
   Why do you avoid composite keys?
+
+
+Presente: "I look for meaningful work where I can mentor junior developers." (Busco un trabajo con propósito donde pueda mentorear a desarrolladores junior).
+Pasado: "My transition from C# to Java was a meaningful step in my career." (Mi transición de C# a Java fue un paso significativo en mi carrera).
+Futuro: "I hope this new role will be meaningful for my long-term professional growth." (Espero que este nuevo rol sea significativo para mi crecimiento profesional a largo plazo).
+
+Presente: "A selfish developer never shares knowledge with the team." (Un desarrollador egoísta nunca comparte conocimiento con el equipo). ¡Gran verdad para decir en una entrevista!
+Pasado: "Early in my career, I was a bit selfish with my time, but I learned the value of teamwork." (Al inicio de mi carrera, era un poco egoísta con mi tiempo, pero aprendí el valor del trabajo en equipo). Esto demuestra madurez y autoconciencia.
+Futuro: "I will not be selfish with my experience; I plan to document everything for the next generation of developers." (No seré egoísta con mi experiencia; planeo documentar todo para la próxima generación de desarrolladores).
+
+Presente: "I practice English with several people on HelloTalk every week." (Practico inglés con varias personas en HelloTalk cada semana).
+Pasado: "I solved several complex bugs in the gym-connect project last week." (Resolví varios bugs complejos en el proyecto gym-connect la semana pasada).
+Futuro: "I will apply to several job opportunities in Estonia and remote roles." (Postularé a varias oportunidades de trabajo en Estonia y roles remotos).
