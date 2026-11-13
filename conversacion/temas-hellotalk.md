@@ -3337,3 +3337,155 @@ los temas B2 se irán agregando conforme se cubra el checklist gramatical de B1.
   /aɪ dəʊnt nəʊ ðə wɜːd bət ɪts wen ju kləʊz jə aɪz ənd rest ət naɪt/
   *(No sé la palabra, pero es cuando cierras los ojos y descansas por la noche.)*
 
+## Día 44 — 2026-11-13: Something you used to dislike but now like (nivel B1/B2)
+*(Algo que antes no te gustaba y ahora te gusta — buen tema para hablar de cambios de opinión y gustos)*
+
+**Preguntas que probablemente te hagan:**
+1. Is there something you used to dislike, but now you like?
+   /ɪz ðər ˈsʌmθɪŋ juː ˈjuːst tə dɪsˈlaɪk bət naʊ ju laɪk/
+   *(¿Hay algo que antes no te gustaba y ahora te gusta?)*
+   → Practica "used to" + cambio de opinión.
+2. What was it about it that you didn't like at first?
+   /wɒt wəz ɪt əˈbaʊt ɪt ðət juː dɪdnt laɪk ət fɜːst/
+   *(¿Qué era lo que no te gustaba de eso al principio?)*
+3. What made you change your mind?
+   /wɒt meɪd ju tʃeɪndʒ jə maɪnd/
+   *(¿Qué te hizo cambiar de opinión?)*
+   → Pasado simple + causa.
+4. Do you think people's tastes change as they get older?
+   /də ju θɪŋk ˈpiːplz teɪstz tʃeɪndʒ əz ðeɪ get ˈəʊldə/
+   *(¿Crees que los gustos de la gente cambian conforme envejecen?)*
+   → Opinión general + "as they get older".
+5. Is there something you still don't like, but you tolerate?
+   /ɪz ðər ˈsʌmθɪŋ juː stɪl dəʊnt laɪk bət juː ˈtɒləreɪt/
+   *(¿Hay algo que todavía no te gusta, pero toleras?)*
+6. If you could go back in time, would you tell your younger self to like it sooner?
+   /ɪf ju kʊd gəʊ bæk ɪn taɪm wʊd ju tel jə ˈjʌŋgə self tə laɪk ɪt ˈsuːnə/
+   *(Si pudieras regresar en el tiempo, ¿le dirías a tu yo más joven que le gustara antes?)*
+   → Segundo Condicional. Guárdala para el final.
+
+**Respuestas de ejemplo (adapta a tu caso real):**
+1. "I used to dislike [coffee / vegetables / running], but now I actually enjoy it."
+   /aɪ ˈjuːst tə dɪsˈlaɪk [...] bət naʊ aɪ ˈæktʃuəli ɪnˈdʒɔɪ ɪt/
+2. "At first I didn't like it because [razón]. It seemed [aburrido / difícil / raro]."
+   /ət fɜːst aɪ ˈdɪdnt laɪk ɪt bɪˈkɒz [...] ɪt siːmd [...]/
+3. "I changed my mind when I tried it [de otra manera / con otra persona / en otro momento]."
+   /aɪ tʃeɪndʒd maɪ mind wen aɪ traɪd ɪt [...]/
+4. "Yes, I think so. When you're young you like sweet things, but as you get older you start liking [cosa más adulta]."
+   /jes aɪ θɪŋk səʊ wen juə jʌŋ ju laɪk swiːt θɪŋz bət æz ju get ˈəʊldə ju stɑːt ˈlaɪkɪŋ [...]/
+5. "I still don't like [algo], but I tolerate it because [razón]."
+   /aɪ stɪl dəʊnt laɪk [...] bət aɪ ˈtɒləreɪt ɪt bɪˈkɒz [...]/
+6. "If I could go back in time, I'd tell myself: just try it once, you might like it."
+   /ɪf aɪ kʊd gəʊ bæk ɪn taɪm aɪd tel maɪˈself dʒʌst traɪ ɪt wʌns juː maɪt laɪk ɪt/
+
+**Preguntas para devolver (mantener la charla viva):**
+- "Do you have a food you hated as a child but like now?"
+  /də ju həv ə fuːd ju heɪtɪd əz ə tʃaɪld bət laɪk naʊ/
+  *(¿Tienes un alimento que odiabas de niño pero ahora te gusta?)*
+- "Is there anything you used to love, but now you can't stand?"
+  /ɪz ðər ˈeniθɪŋ juː ˈjuːst tə lʌv bət naʊ juː kɑːnt stænd/
+  *(¿Hay algo que antes amabas, pero ahora no soportas?)*
+- "What's something your parents liked that you didn't?"
+  /wɒts ˈsʌmθɪŋ jə ˈpeərənts laɪkt ðæt juː ˈdɪdnt/
+
+**Vocabulario útil:**
+- to change your mind /tə tʃeɪndʒ jə maɪnd/ — *cambiar de opinión* — "I changed my mind about it."
+- to stand something /tə stænd ˈsʌmθɪŋ/ — *soportar algo* — "I can't stand cold coffee."
+- to grow on someone /tə ɡrəʊ ɒn ˈsʌmwʌn/ — *crecerle a alguien / gustar poco a poco* — "The song grew on me."
+- to get used to /tə get juːst tə/ — *acostumbrarse a* — "I got used to the taste."
+- to tolerate /tə ˈtɒləreɪt/ — *tolerar* — "I tolerate it, but I don't love it."
+- at first /ət fɜːst/ — *al principio* — "At first I hated it, but now I love it."
+- to come around /tə kʌm əˈraʊnd/ — *cambiar de opinión / aceptar* — "She finally came around to the idea."
+
+**Estructuras B1/B2 para practicar (intenta usarlas sin pensar demasiado):**
+- "I used to..., but now I..." /aɪ ˈjuːst tə bət naʊ aɪ/ — *Antes..., pero ahora...*
+- "It grew on me." /ɪt ɡrəʊd ɒn miː/ — *Me fue gustando poco a poco.*
+- "What made me change my mind was..." /wɒt meɪd miː tʃeɪndʒ maɪ mind wəz/ — *Lo que me hizo cambiar de opinión fue...*
+- "I can't stand..." /aɪ kɑːnt stænd/ — *No soporto...*
+- "If I could go back in time, I'd..." /ɪf aɪ kʊd gəʊ bæk ɪn taɪm aɪd/ — *Si pudiera regresar en el tiempo, ...*
+
+**Frase de rescate:**
+- "I don't know the word in English, but it's when something didn't seem good at first, and then you started liking it."
+  /aɪ dəʊnt nəʊ ðə wɜːd ɪn ˈɪŋɡlɪʃ bət ɪts wen ˈsʌmθɪŋ dɪdnt siːm ɡʊd ət fɜːst ənd ðen ju stɑːrtɪd ˈlaɪkɪŋ ɪt/
+  *(No sé la palabra en inglés, pero es cuando algo no parecía bueno al principio, y luego empezaste a gustarle.)*
+
+## Día 45 — 2026-11-14: Living alone or with other people? (nivel B1/B2)
+*(Vivir solo o acompañado — tema cotidiano: independencia, compañeros de piso y soledad)*
+
+**Preguntas que probablemente te hagan:**
+1. Have you ever lived alone?
+   /həv ju ˈevə lɪvd əˈləʊn/
+   *(¿Alguna vez has vivido solo?)*
+   → Practica Present Perfect con "ever".
+2. What's the hardest part of living alone?
+   /wɒts ðə ˈhɑːdɪst pɑːt əv ˈlɪvɪŋ əˈləʊn/
+   *(¿Cuál es la parte más difícil de vivir solo?)*
+3. Would you rather live alone or share a flat with other people?
+   /wʊd ju ˈrɑːðə lɪv əˈləʊn ɔː ʃeə ə flæt wɪð ˈʌðə ˈpiːpl/
+   *(¿Preferirías vivir solo o compartir piso con otras personas?)*
+   → "Would rather... or...?" (preferencia).
+4. Have you ever had a bad flatmate? What happened?
+   /həv ju ˈevə həd ə bæd ˈflætmeɪt wɒt ˈhæpənd/
+   *(¿Alguna vez has tenido un mal compañero de piso? ¿Qué pasó?)*
+   → Present Perfect + pasado simple para contar la anécdota.
+5. Do you think everyone should live alone at least once in their life?
+   /də ju θɪŋk ˈevriwʌn ʃʊd lɪv əˈləʊn ət liːst wʌns ɪn ðeə laɪf/
+   *(¿Crees que todos deberían vivir solos al menos una vez en la vida?)*
+   → Opinión + "should". Genera desacuerdo, ideal para sala grupal.
+6. What would your perfect home look like if you could design it?
+   /wɒt wʊd jə ˈpɜːfɪkt həʊm lʊk laɪk ɪf ju kʊd dɪˈzaɪn ɪt/
+   *(¿Cómo sería tu casa perfecta si pudieras diseñarla?)*
+   → Segundo Condicional. Guárdala para el final.
+
+**Respuestas de ejemplo (adapta a tu caso real):**
+1. "Yes, I've lived alone for about [a year], and honestly, I love the freedom."
+   /jes aɪv lɪvd əˈləʊn fər əˈbaʊt [...] ənd ˈɒnɪstli aɪ lʌv ðə ˈfriːdəm/
+2. "The hardest part is when you're ill — there's nobody to make you soup or ask how you feel."
+   /ðə ˈhɑːdɪst pɑːt ɪz wen jʊər ɪl ðeəz ˈnəʊbədi tə meɪk ju suːp ɔːr ɑːsk haʊ ju fiːl/
+3. "I'd rather share a flat, as long as the people are easy-going. Living alone can get too quiet."
+   /aɪd ˈrɑːðə ʃeə ə flæt əz lɒŋ əz ðə ˈpiːpl ər ˌiːzi ˈɡəʊɪŋ ˈlɪvɪŋ əˈləʊn kən get tuː ˈkwaɪət/
+4. "Yes, once. He never washed the dishes and never paid the bills on time, so one day we had a serious talk."
+   /jes wʌns hi ˈnevə wɒʃt ðə ˈdɪʃɪz ənd ˈnevə peɪd ðə bɪlz ɒn taɪm səʊ wʌn deɪ wi həd ə ˈsɪəriəs tɔːk/
+5. "I think so. Living alone teaches you to take care of yourself and to be comfortable in your own company."
+   /aɪ θɪŋk səʊ ˈlɪvɪŋ əˈləʊn ˈtiːtʃɪz ju tə teɪk keər əv jɔːˈself ənd tə bi ˈkʌmftəbl ɪn jɔːr əʊn ˈkʌmpəni/
+6. "If I could design my perfect home, it'd be a small flat with a big window, lots of plants and a quiet street."
+   /ɪf aɪ kʊd dɪˈzaɪn maɪ ˈpɜːfɪkt həʊm ɪtd bi ə smɔːl flæt wɪð ə bɪɡ ˈwɪndəʊ lɒts əv plɑːnts ənd ə ˈkwaɪət striːt/
+
+**Preguntas para devolver (mantener la charla viva):**
+- "Do you enjoy your own company?"
+  /də ju ɪnˈdʒɔɪ jɔːr əʊn ˈkʌmpəni/
+  *(¿Disfrutas de tu propia compañía?)*
+- "What do you do when you feel lonely at home?"
+  /wɒt də ju du wen ju fiːl ˈləʊnli ət həʊm/
+  *(¿Qué haces cuando te sientes solo en casa?)*
+- "Who does the chores where you live?"
+  /huː dʌz ðə tʃɔːz weə ju lɪv/
+  *(¿Quién hace las tareas de la casa donde vives?)*
+
+**Vocabulario útil:**
+- a flatmate /ə ˈflætmeɪt/ — *un compañero de piso* — "My flatmate is easy to live with."
+- to live on your own /tə lɪv ɒn jɔːr ˈəʊn/ — *vivir solo / por tu cuenta* — "I've been living on my own since last year."
+- to split the rent /tə splɪt ðə rent/ — *dividir el alquiler* — "We split the rent fifty-fifty."
+- chores /tʃɔːz/ — *las tareas de la casa* — "We take turns doing the chores."
+- to pull your weight /tə pʊl jə weɪt/ — *aportar lo que te toca* — "Everyone has to pull their weight."
+- to get on someone's nerves /tə get ɒn ˈsʌmwʌnz nɜːvz/ — *sacarle de quicio a alguien* — "The noise started to get on my nerves."
+- personal space /ˈpɜːsənl speɪs/ — *espacio personal* — "I need my personal space."
+- to move out /tə muːv aʊt/ — *mudarse (de una casa)* — "He moved out after two months."
+
+**Estructuras B1/B2 para practicar (intenta usarlas sin pensar demasiado):**
+- "I've been living on my own for..." (Present Perfect Continuous)
+  /aɪv bɪn ˈlɪvɪŋ ɒn maɪ ˈəʊn fə/
+- "I'd rather ... than ..." (preferencia)
+  /aɪd ˈrɑːðə ðən/
+- "What I miss most is..." (cleft sentence para enfatizar)
+  /wɒt aɪ mɪs məʊst ɪz/
+- "It depends on..." (matizar una respuesta)
+  /ɪt dɪˈpendz ɒn/
+- "If I could..., I'd..." (Segundo Condicional)
+  /ɪf aɪ kʊd aɪd/
+
+**Frase de rescate:**
+- "I don't know the word in English, but it's the person you share a flat with."
+  /aɪ dəʊnt nəʊ ðə wɜːd ɪn ˈɪŋɡlɪʃ bət ɪts ðə ˈpɜːsn ju ʃeə ə flæt wɪð/
+  *(No sé la palabra en inglés, pero es la persona con la que compartes piso.)*
+
