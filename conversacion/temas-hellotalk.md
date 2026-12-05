@@ -3489,3 +3489,167 @@ los temas B2 se irán agregando conforme se cubra el checklist gramatical de B1.
   /aɪ dəʊnt nəʊ ðə wɜːd ɪn ˈɪŋɡlɪʃ bət ɪts ðə ˈpɜːsn ju ʃeə ə flæt wɪð/
   *(No sé la palabra en inglés, pero es la persona con la que compartes piso.)*
 
+## Día 46 — 2026-11-21: Photography and the photos you keep (nivel B1/B2)
+*(Fotografía y las fotos que conservas — tema visual: puedes mostrar una foto en pantalla y contar su historia)*
+
+**Preguntas que probablemente te hagan:**
+1. Do you take a lot of photos? What do you usually photograph?
+   /də ju teɪk ə lɒt əv ˈfəʊtəʊz wɒt də ju ˈjuːʒʊəli ˈfəʊtəɡrɑːf/
+   *(¿Tomas muchas fotos? ¿Qué sueles fotografiar?)*
+   → Presente simple para hábitos.
+2. Is there a photo you keep on your phone and look at often?
+   /ɪz ðər ə ˈfəʊtəʊ ju kiːp ɒn jə fəʊn ənd lʊk ət ˈɒfən/
+   *(¿Hay alguna foto que tengas en el celular y mires seguido?)*
+3. Can you tell me the story behind a photo you like?
+   /kən ju tel miː ðə ˈstɔːri bɪˈhaɪnd ə ˈfəʊtəʊ ju laɪk/
+   *(¿Puedes contarme la historia detrás de una foto que te guste?)*
+   → Pasado simple para narrar.
+4. When was the last time you took a photo just because the light looked nice?
+   /wen wəz ðə lɑːst taɪm ju tʊk ə ˈfəʊtəʊ dʒʌst bɪˈkɒz ðə laɪt lʊkt naɪs/
+   *(¿Cuándo fue la última vez que tomaste una foto solo porque la luz se veía bonita?)*
+5. Do you prefer taking photos or being in them?
+   /də ju prɪˈfɜː ˈteɪkɪŋ ˈfəʊtəʊz ɔː biːɪŋ ɪn ðəm/
+   *(¿Prefieres tomar fotos o salir en ellas?)*
+   → "prefer + gerundio". Suele dar respuestas cortas y divertidas.
+6. If you could keep only one photo for the rest of your life, which one would it be?
+   /ɪf ju kʊd kiːp ˈəʊnli wʌn ˈfəʊtəʊ fə ðə rest əv jə laɪf wɪtʃ wʌn wʊd ɪt biː/
+   *(Si pudieras quedarte con una sola foto el resto de tu vida, ¿cuál sería?)*
+   → Segundo Condicional. Guárdala para el final.
+
+**Respuestas de ejemplo (adapta a tu caso real):**
+1. "I take loads of photos, mostly of [my family / the street / my dog]."
+   /aɪ teɪk ləʊdz əv ˈfəʊtəʊz ˈməʊstli əv [...]/
+2. "Yes — there's one of [persona] that I open whenever I'm having a bad day."
+   /jes ðeəz wʌn əv [...] ðət aɪ ˈəʊpən wenˈevər aɪm ˈhævɪŋ ə bæd deɪ/
+3. "It was taken on [viaje / cumpleaños]. We were [doing something], and someone told me to wait a second."
+   /ɪt wəz ˈteɪkən ɒn [...] wi wə [...] ənd ˈsʌmwʌn təʊld miː tə weɪt ə ˈsekənd/
+4. "Last week, actually. The sun was coming through the window and it looked [bonito]."
+   /lɑːst wiːk ˈæktʃuəli ðə sʌn wəz ˈkʌmɪŋ θruː ðə ˈwɪndəʊ ənd ɪt lʊkt [...]/
+5. "I don't mind being in them, but I prefer taking them — I like catching the moment."
+   /aɪ dəʊnt maɪnd biːɪŋ ɪn ðəm bət aɪ prɪˈfɜː ˈteɪkɪŋ ðəm aɪ laɪk ˈkætʃɪŋ ðə ˈməʊmənt/
+6. "It'd be a photo of [persona], because it reminds me of [algo]."
+   /ɪtd bi ə ˈfəʊtəʊ əv [...] bɪˈkɒz ɪt rɪˈmaɪndz miː əv [...]/
+
+**Preguntas para devolver (mantener la charla viva):**
+- "Can I see it? Show me your screen."
+  /kən aɪ siː ɪt ʃəʊ miː jə skriːn/
+  *(¿Puedo verla? Enséñame la pantalla.)*
+- "Who took it?"
+  /huː tʊk ɪt/
+  *(¿Quién la tomó?)*
+- "Is that a photo of [persona / lugar]?"
+  /ɪz ðæt ə ˈfəʊtəʊ əv [...]/
+  *(¿Es una foto de [persona / lugar]?)*
+
+**Vocabulario útil:**
+- a photo /ə ˈfəʊtəʊ/ — *una foto* — "I keep this photo on my phone."
+- to take a photo /tə teɪk ə ˈfəʊtəʊ/ — *tomar una foto* — "I took a photo of the sunset."
+- to photograph /tə ˈfəʊtəɡrɑːf/ — *fotografiar* — "I photograph buildings when I travel."
+- a selfie /ə ˈselfi/ — *una selfie* — "I almost never take selfies."
+- to capture a moment /tə ˈkæptʃə ə ˈməʊmənt/ — *capturar un momento* — "I want to capture the moment before it's gone."
+- blurry /ˈblɜːri/ — *borroso* — "The photo is a bit blurry, but I love it."
+- to remind someone of something /tə rɪˈmaɪnd ˈsʌmwʌn əv ˈsʌmθɪŋ/ — *recordarle algo a alguien* — "It reminds me of my childhood."
+- to look at /tə lʊk ət/ — *mirar* — "I look at that photo when I miss home."
+
+**Estructuras B1/B2 para practicar (intenta usarlas sin pensar demasiado):**
+- "I take..." / "I took..." (presente simple para hábito, pasado simple para la anécdota)
+  /aɪ teɪk/ · /aɪ tʊk/
+- "It was taken in/on..." (voz pasiva en pasado — del checklist B1)
+  /ɪt wəz ˈteɪkən ɪn/ · /ɪt wəz ˈteɪkən ɒn/
+- "It reminds me of..." (para explicar por qué conservas algo)
+  /ɪt rɪˈmaɪndz miː əv/
+- "I look at it when..." / "I keep it because..."
+  /aɪ lʊk ət ɪt wen/ · /aɪ kiːp ɪt bɪˈkɒz/
+- "If I could keep only one..., I'd..." (Segundo Condicional)
+  /ɪf aɪ kʊd kiːp ˈəʊnli wʌn aɪd/
+- "I wish I'd taken more photos of..." (wish + pasado perfecto, B2)
+  /aɪ wɪʃ aɪd ˈteɪkən mɔː ˈfəʊtəʊz əv/
+
+**Frase de rescate:**
+- "I don't know the word in English, but it's a photo that isn't clear because the camera moved."
+  /aɪ dəʊnt nəʊ ðə wɜːd ɪn ˈɪŋɡlɪʃ bət ɪts ə ˈfəʊtəʊ ðət ˈɪznt klɪə bɪˈkɒz ðə ˈkæmərə muːvd/
+  *(No sé la palabra en inglés, pero es una foto que no se ve clara porque la cámara se movió.)*
+
+## Día 47 — 2026-11-21: Saying no and setting boundaries (nivel B1/B2)
+*(Decir "no" y poner límites — tema cotidiano con opinión: todos han dicho "sí" cuando querían decir "no")*
+
+**Preguntas que probablemente te hagan:**
+1. Is it easy for you to say no, or do you usually agree?
+   /ɪz ɪt ˈiːzi fə ju tə seɪ nəʊ ɔː də ju ˈjuːʒʊəli əˈɡriː/
+   *(¿Te resulta fácil decir no, o sueles aceptar?)*
+   → Presente simple + "or" para contrastar.
+2. When was the last time you said no to something?
+   /wen wəz ðə lɑːst taɪm ju sed nəʊ tə ˈsʌmθɪŋ/
+   *(¿Cuándo fue la última vez que dijiste no a algo?)*
+   → Pasado simple para contar la anécdota.
+3. Why do you think some people find it hard to say no?
+   /waɪ də ju θɪŋk sʌm ˈpiːpl faɪnd ɪt hɑːd tə seɪ nəʊ/
+   *(¿Por qué crees que a algunas personas les cuesta decir no?)*
+   → "find it + adjetivo + to..." + opinión.
+4. Have you ever agreed to something and then regretted it?
+   /həv ju ˈevə əˈɡriːd tə ˈsʌmθɪŋ ənd ðen rɪˈɡretɪd ɪt/
+   *(¿Alguna vez aceptaste algo y luego te arrepentiste?)*
+   → Present Perfect + desarrollo en pasado. Casi todos tienen un ejemplo.
+5. Do you think it's rude to say no directly, or is it fine?
+   /də ju θɪŋk ɪts ruːd tə seɪ nəʊ dɪˈrektli ɔːr ɪts faɪn/
+   *(¿Crees que decir no directamente es de mala educación, o está bien?)*
+   → Opinión + contraste. Genera desacuerdo, ideal para sala grupal.
+6. If a friend asked you for a favour you didn't want to do, what would you say?
+   /ɪf ə frend ɑːskt ju fə ə ˈfeɪvər ju ˈdɪdnt wɒnt tə du wɒt wʊd ju seɪ/
+   *(Si un amigo te pidiera un favor que no quieres hacer, ¿qué le dirías?)*
+   → Segundo Condicional. Guárdala para el final.
+
+**Respuestas de ejemplo (adapta a tu caso real):**
+1. "Not really — I find it hard to say no, especially to people I know well."
+   /nɒt ˈrɪəli aɪ faɪnd ɪt hɑːd tə seɪ nəʊ ɪˈspeʃəli tə ˈpiːpl aɪ nəʊ wel/
+2. "Last week. Someone asked me to [hacer algo] and I said I was too busy — which was true, actually."
+   /lɑːst wiːk ˈsʌmwʌn ɑːskt miː tə [...] ənd aɪ sed aɪ wəz tuː ˈbɪzi wɪtʃ wəz truː ˈæktʃuəli/
+3. "Because they don't want to disappoint people. Saying yes feels safer in the moment."
+   /bɪˈkɒz ðeɪ dəʊnt wɒnt tə ˌdɪsəˈpɔɪnt ˈpiːpl ˈseɪɪŋ jes fiːlz ˈseɪfər ɪn ðə ˈməʊmənt/
+4. "Yes, more than once. I agreed to [algo] and then spent the whole weekend regretting it."
+   /jes mɔː ðən wʌns aɪ əˈɡriːd tə [...] ənd ðen spent ðə həʊl ˈwiːkˌend rɪˈɡretɪŋ ɪt/
+5. "It depends how you say it. A simple 'I can't this time' is polite enough, I think."
+   /ɪt dɪˈpendz haʊ ju seɪ ɪt ə ˈsɪmpl aɪ kɑːnt ðɪs taɪm ɪz pəˈlaɪt ɪˈnʌf aɪ θɪŋk/
+6. "I'd be honest but kind — something like 'Sorry, I can't do that, but I hope it goes well.'"
+   /aɪd bi ˈɒnɪst bət kaɪnd ˈsʌmθɪŋ laɪk ˈsɒri aɪ kɑːnt du ðæt bət aɪ həʊp ɪt ɡəʊz wel/
+
+**Preguntas para devolver (mantener la charla viva):**
+- "Would you say yes, just to keep the peace?"
+  /wʊd ju seɪ jes dʒʌst tə kiːp ðə piːs/
+  *(¿Dirías que sí solo para mantener la paz?)*
+- "Is it easier to say no by message or face to face?"
+  /ɪz ɪt ˈiːziə tə seɪ nəʊ baɪ ˈmesɪdʒ ɔː feɪs tə feɪs/
+  *(¿Es más fácil decir no por mensaje o cara a cara?)*
+- "Do you ever say 'yes' and then try to get out of it?"
+  /də ju ˈevə seɪ jes ənd ðen traɪ tə get aʊt əv ɪt/
+  *(¿Alguna vez dices "sí" y luego tratas de salirte?)*
+
+**Vocabulario útil:**
+- to say no /tə seɪ nəʊ/ — *decir no* — "I've learned to say no."
+- to set a boundary /tə set ə ˈbaʊndəri/ — *poner un límite* — "I'm learning to set boundaries at work."
+- to agree to something /tə əˈɡriː tə ˈsʌmθɪŋ/ — *aceptar algo* — "I agreed to help, but I regret it."
+- to regret something /tə rɪˈɡret ˈsʌmθɪŋ/ — *arrepentirse de algo* — "I regretted saying yes."
+- to let someone down /tə let ˈsʌmwʌn daʊn/ — *decepcionar a alguien* — "I don't want to let him down."
+- to get out of something /tə get aʊt əv ˈsʌmθɪŋ/ — *librarse de algo* — "I tried to get out of it."
+- to feel guilty /tə fiːl ˈɡɪlti/ — *sentirse culpable* — "I feel guilty when I say no."
+- firm /fɜːm/ — *firme, que no cede* — "Be firm but polite."
+
+**Estructuras B1/B2 para practicar (intenta usarlas sin pensar demasiado):**
+- "I find it hard to..." (expresar dificultad)
+  /aɪ faɪnd ɪt hɑːd tə/
+- "I've learned to..." (Present Perfect + resultado)
+  /aɪv lɜːnt tə/
+- "I used to say yes to everything, but now I..." (hábito pasado que cambió)
+  /aɪ ˈjuːst tə seɪ jes tə ˈevriθɪŋ bət naʊ aɪ/
+- "It depends how..." / "It depends on..." (matizar una respuesta)
+  /ɪt dɪˈpendz haʊ/ · /ɪt dɪˈpendz ɒn/
+- "I wish I'd said no sooner." (wish + pasado perfecto, B2)
+  /aɪ wɪʃ aɪd sed nəʊ ˈsuːnə/
+- "If a friend asked me..., I'd..." (Segundo Condicional)
+  /ɪf ə frend ɑːskt miː aɪd/
+
+**Frase de rescate:**
+- "I don't know the word in English, but it's when you say yes even though you really want to say no."
+  /aɪ dəʊnt nəʊ ðə wɜːd ɪn ˈɪŋɡlɪʃ bət ɪts wen ju seɪ jes ˈiːvn ðəʊ ju ˈrɪəli wɒnt tə seɪ nəʊ/
+  *(No sé la palabra en inglés, pero es cuando dices que sí aunque en realidad quieres decir que no.)*
+

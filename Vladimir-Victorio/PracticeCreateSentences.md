@@ -93,3 +93,6 @@ Futuro: "I will not be selfish with my experience; I plan to document everything
 Presente: "I practice English with several people on HelloTalk every week." (Practico inglés con varias personas en HelloTalk cada semana).
 Pasado: "I solved several complex bugs in the gym-connect project last week." (Resolví varios bugs complejos en el proyecto gym-connect la semana pasada).
 Futuro: "I will apply to several job opportunities in Estonia and remote roles." (Postularé a varias oportunidades de trabajo en Estonia y roles remotos).
+
+I'm ahead in knowledge vs other person in C#
+I'm ahead to C# knowledge versus other person
